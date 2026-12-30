@@ -52,3 +52,74 @@ m4/lt~obsolete.m4
 # can automatically generate from config.status script
 # (which is called by configure script))
 Makefile
+
+# HueLeaf EPD Lab Community
+# Assemblies, build output and local runtime
+**/bin/
+**/obj/
+**/build/
+artifacts/
+dist/
+*.user
+.vs/
+.venv/
+**/__pycache__/
+*.py[cod]
+*.dll
+*.exe
+*.pdb
+*.zip
+*.elf
+*.bin
+*.map
+*.dw[12]
+*.lut
+*.npz
+*.npy
+*.pt
+*.pth
+*.onnx
+*.sqlite*
+*.db
+*.log
+*.pem
+.env*
+*.local
+**/python.path
+**/sdkconfig
+**/sdkconfig.old
+**/managed_components/
+# Generated user material
+Workspace/
+Results/
+Archive/
+**/runs/
+**/versions/
+**/frames/
+**/assets/
+**/.hueleaf-community-*
+*.hlmodel
+*.csv
+!firmware/companion/partitions.csv
+*.jsonl
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+*.webm
+*.mpg
+*.apng
+*.png
+!docs/images/*.png
+**/models/
+**/catalog.zip
+**/build-*/
+
+# Private experiments and release outputs
+/output/
+/tmp/
+/materials/
+**/capture.json
+**/measurements.csv
+**/evidence/
+**/backups/

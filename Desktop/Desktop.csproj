@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+  <OutputType>WinExe</OutputType><TargetFramework>net8.0-windows</TargetFramework><UseWPF>true</UseWPF>
+  <AssemblyName>HueLeaf EPD Lab Community</AssemblyName><RootNamespace>HueLeaf.Desktop</RootNamespace>
+  <StartupObject>HueLeaf.Desktop.App</StartupObject>
+  <ApplicationIcon Condition="Exists('leaf.ico')">leaf.ico</ApplicationIcon>
+</PropertyGroup>
+<ItemGroup><ProjectReference Include="../Core/Core.csproj"/></ItemGroup>
+</Project>

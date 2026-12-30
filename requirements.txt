@@ -1,0 +1,4 @@
+# Runtime for Engine and the local build. Optional video/camera dependencies are documented separately.
+Pillow==13.0.0
+numpy==2.3.5
+pyserial==3.5
