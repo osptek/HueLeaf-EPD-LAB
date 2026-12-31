@@ -1,4 +1,4 @@
-# HueLeaf EPD Lab Community 2.0
+# HueLeaf EPD Lab Community 2.0.0
 
 简体中文 · [English](README.en.md)　|　[MIT](LICENSE) · [许可范围](NOTICE.md)
 
